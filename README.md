@@ -14,8 +14,9 @@
 </div>
 
 ---
+## 🎬 Demo 
 
-
+👉 **[Watch Bluemoon in action](https://youtu.be/RGi8kz2IFyw?si=tc5Ov98pGgCw7odZ)** 
 
 ## 🎯 Giới thiệu
 
